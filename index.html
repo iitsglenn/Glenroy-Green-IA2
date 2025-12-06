@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic boilerplate -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetScoops - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">SweetScoops</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="invoice.html">Invoice</a>
+      <a href="about.html">About</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home intro -->
+    <section class="hero">
+      <h1>Welcome to SweetScoops Ice Cream Shop</h1>
+      <p>Cool, creamy happiness in every scoop. Build your perfect order and check out online.</p>
+      <p class="footer-note">Sign in or register to keep your orders saved on this device.</p>
+    </section>
+
+    <!-- Simple product list -->
+    <h2>Featured Flavours</h2>
+    <section class="products">
+      <article class="product-card">
+        <h3>Classic Vanilla Cone</h3>
+        <p>Smooth vanilla ice cream in a crispy cone.</p>
+        <p><strong>$350.00</strong></p>
+        <button class="btn btn-primary"
+                type="button"
+                onclick="addToCart('p1','Classic Vanilla Cone',350)">
+          Add to Cart
+        </button>
+      </article>
+
+      <article class="product-card">
+        <h3>Chocolate Fudge Sundae</h3>
+        <p>Rich chocolate ice cream with hot fudge and nuts.</p>
+        <p><strong>$600.00</strong></p>
+        <button class="btn btn-primary"
+                type="button"
+                onclick="addToCart('p2','Chocolate Fudge Sundae',600)">
+          Add to Cart
+        </button>
+      </article>
+
+      <article class="product-card">
+        <h3>Strawberry Bliss Cup</h3>
+        <p>Fresh strawberry swirls with whipped cream.</p>
+        <p><strong>$500.00</strong></p>
+        <button class="btn btn-primary"
+                type="button"
+                onclick="addToCart('p3','Strawberry Bliss Cup',500)">
+          Add to Cart
+        </button>
+      </article>
+
+      <article class="product-card">
+        <h3>Cookies &amp; Cream Tub (1L)</h3>
+        <p>Family-sized tub packed with cookie chunks.</p>
+        <p><strong>$1,400.00</strong></p>
+        <button class="btn btn-primary"
+                type="button"
+                onclick="addToCart('p4','Cookies &amp; Cream Tub (1L)',1400)">
+          Add to Cart
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SweetScoops Ice Cream Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

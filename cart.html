@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic boilerplate -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetScoops - Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">SweetScoops</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="invoice.html">Invoice</a>
+      <a href="about.html">About</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+
+    <!-- Cart table -->
+    <table aria-label="Shopping cart items">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price ($)</th>
+          <th>Quantity</th>
+          <th>Sub-total ($)</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+
+    <!-- Cart totals -->
+    <div class="totals">
+      <p>Sub-total: $<span id="cart-subtotal">0.00</span></p>
+      <p>Discount: $<span id="cart-discount">0.00</span></p>
+      <p>Tax (15%): $<span id="cart-tax">0.00</span></p>
+      <p><strong>Total: $<span id="cart-total">0.00</span></strong></p>
+    </div>
+
+    <div style="margin-top:10px;">
+      <button class="btn btn-danger" id="cart-clear" type="button">Clear Cart</button>
+      <a href="checkout.html" class="btn btn-primary">Proceed to Checkout</a>
+      <a href="index.html" class="btn btn-outline">Continue Shopping</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SweetScoops Ice Cream Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
